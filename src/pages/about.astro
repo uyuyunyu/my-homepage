@@ -1,0 +1,123 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="About | muni3teamのホームページ">
+	<img src="/images/icon.jpg" alt="プロフィールアイコン" class="profile-img" />
+	<h1>自己紹介</h1>
+    <p>UEC25 Ⅰ類 デザイン思考・データサイエンスプログラム</p>
+    <p>VLL / MMA / TeRes 所属</p>
+    
+
+	<div class="social-links">
+		<a href="https://x.com/muNi3_team" target="_blank" rel="noopener noreferrer">
+			Twitter (X)
+		</a>
+		<a href="https://www.youtube.com/@muni3team" target="_blank" rel="noopener noreferrer">
+			Youtube
+		</a>
+        <a href="https://www.nicovideo.jp/user/145122274" target="_blank" rel="noopener noreferrer">
+			niconico
+		</a>
+	</div>
+
+	<h2>使用機材</h2>
+	<table class="equipment-table">
+		<tbody>
+			<tr>
+				<th scope="row">プロセッサ</th>
+				<td>Intel(R) Core(TM) Ultra 7 258V (2.20 GHz)</td>
+			</tr>
+			<tr>
+				<th scope="row">RAM</th>
+				<td>32.0 GB (31.5 GB 使用可能)</td>
+			</tr>
+			<tr>
+				<th scope="row">ストレージ</th>
+				<td>1TB</td>
+			</tr>
+			<tr>
+				<th scope="row">マウス</th>
+				<td>Logi M550</td>
+			</tr>
+			<tr>
+				<th scope="row">モニター</th>
+				<td>LGの22EN43（サイズ不明）</td>
+			</tr>
+			<tr>
+				<th scope="row">キーボード</th>
+				<td>ロジクール（詳細不明）</td>
+			</tr>
+			<tr>
+				<th scope="row">モニターヘッドホン</th>
+				<td>ATH-M50xBT2</td>
+			</tr>
+			<tr>
+				<th scope="row">モニターではないスピーカー</th>
+				<td>Bose Mini Ⅱ SE SoundLink</td>
+			</tr>
+			<tr>
+				<th scope="row">モニターではないイヤホン</th>
+				<td>ATH-SQ1TW2NC</td>
+			</tr>
+		</tbody>
+	</table>
+
+    <h2>使用音源</h2>
+    <h4>MODO BASS 2</h4>
+    <h4>Addictive Drums 2</h4>
+    <h4>Addictive Keys</h4>
+    <h4>vital</h4>
+    <h4>Magical 8bit Plug2</h4>
+</Layout>
+
+<style>
+	.profile-img {
+		width: 120px;
+		height: 120px;
+		border-radius: 50%;
+		object-fit: cover;
+		box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+	}
+
+	.social-links {
+		display: flex;
+		gap: 0.75rem;
+		margin-top: 1rem;
+	}
+
+	.social-links a {
+		padding: 0.4rem 1rem;
+		border: 1px solid #4a90d9;
+		border-radius: 999px;
+		color: #4a90d9;
+		text-decoration: none;
+		font-size: 0.9rem;
+		transition: background-color 0.2s ease, color 0.2s ease;
+	}
+
+	.social-links a:hover {
+		background-color: #4a90d9;
+		color: #fff;
+	}
+
+	.equipment-table {
+		width: 100%;
+		border-collapse: collapse;
+		font-size: inherit;
+	}
+
+	.equipment-table th,
+	.equipment-table td {
+		border: 1px solid #ddd;
+		padding: 0.5rem 0.75rem;
+		text-align: left;
+		vertical-align: top;
+		font-weight: 400;
+		overflow-wrap: anywhere;
+	}
+
+	.equipment-table th {
+		width: 40%;
+	}
+</style>

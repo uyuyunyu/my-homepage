@@ -1,0 +1,126 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="muni3teamのホームページ">
+	<h1>こんにちは、muni3teamです</h1>
+	<p>随時更新していきます！</p>
+
+	<section class="news">
+		<h2>お知らせ</h2>
+		<ul class="news-list">
+			<li>
+				<time datetime="2026-12-18">2026.12.18</time>
+				<div class="news-content">
+					『Sparkle』各種ストリーミングサイトで配信開始！
+					<iframe
+						class="streaming-player"
+						src="https://linkco.re/embed/rn0HFycq"
+						title="『Sparkle』ストリーミング配信"
+						width="300"
+						height="600"
+						allow="autoplay; encrypted-media"
+						loading="lazy"
+					></iframe>
+				</div>
+			</li>
+			<li>
+				<time datetime="2026-12-04">2026.12.04</time>
+				<div class="news-content">
+					MIKUEC2026テーマソング『Sparkle』公開
+					<iframe
+						src="https://www.youtube.com/embed/pUz7aIo02Kg?si=XZ0lPfymjRNisM0p"
+						title="MIKUEC2026テーマソング『Sparkle』"
+						allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+						allowfullscreen
+						loading="lazy"
+					></iframe>
+				</div>
+			</li>
+			<li>
+				<time datetime="2026-11-23">2026.11.23</time>
+				<div class="news-content">
+					無色透明祭4に『Green Eyed Loser / 重音テト』で参加
+					<iframe
+						src="https://embed.nicovideo.jp/watch/so46899028"
+						title="『Green Eyed Loser / 重音テト』"
+						allow="autoplay; encrypted-media; fullscreen; picture-in-picture"
+						allowfullscreen
+						loading="lazy"
+					></iframe>
+				</div>
+			</li>
+			<li>
+				<time datetime="2026-07-27">2026.07.27</time>
+				<div class="news-content">
+					TETOECテーマソング『Dear Truth』公開
+					<iframe
+						src="https://www.youtube.com/embed/rpVxo771sQ0?si=kYbM3zweKjL9u_21"
+						title="TETOECテーマソング『Dear Truth』"
+						allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+						allowfullscreen
+						loading="lazy"
+					></iframe>
+				</div>
+			</li>
+		</ul>
+	</section>
+</Layout>
+
+<style>
+	.news {
+		margin-top: 2.5rem;
+		padding: 1.5rem 0;
+		border-top: 1px solid #333;
+		border-bottom: 1px solid #333;
+	}
+
+	.news h2 {
+		margin: 0 0 1rem;
+	}
+
+	.news-list {
+		list-style: none;
+		margin: 0;
+		padding: 0;
+	}
+
+	.news-list li {
+		display: grid;
+		grid-template-columns: 7rem minmax(0, 1fr);
+		gap: 1rem;
+		padding: 0.9rem 0;
+	}
+
+	.news-list li + li {
+		border-top: 1px solid #ddd;
+	}
+
+	.news-list time {
+		color: #666;
+		font-variant-numeric: tabular-nums;
+	}
+
+	.news-content iframe {
+		display: block;
+		width: 100%;
+		max-width: 480px;
+		aspect-ratio: 16 / 9;
+		margin-top: 0.5rem;
+		border: none;
+		border-radius: 8px;
+	}
+
+	.news-content .streaming-player {
+		max-width: 300px;
+		height: 600px;
+		aspect-ratio: auto;
+	}
+
+	@media (max-width: 480px) {
+		.news-list li {
+			grid-template-columns: 1fr;
+			gap: 0.25rem;
+		}
+	}
+</style>
